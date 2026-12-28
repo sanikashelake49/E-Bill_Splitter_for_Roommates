@@ -13,7 +13,7 @@ public class LoginFrame extends JFrame {
    
 	public LoginFrame() {
 		
-		setTitle("Login - E Bill Splitter");
+		setTitle("Login - E Bill Splitter"); 
 		setSize(400,250);
 		setLocationRelativeTo(null);
 		setDefaultCloseOperation(EXIT_ON_CLOSE);
